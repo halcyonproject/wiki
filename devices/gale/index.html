@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Redmi 13C/POCO C65 (gale) | Halcyon Wiki</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://wiki.hlcyn.org/devices/gale"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Redmi 13C/POCO C65 (gale) | Halcyon Wiki"><meta data-rh="true" name="description" content="Device Information"><meta data-rh="true" property="og:description" content="Device Information"><link data-rh="true" rel="icon" href="/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://wiki.hlcyn.org/devices/gale"><link data-rh="true" rel="alternate" href="https://wiki.hlcyn.org/devices/gale" hreflang="en"><link data-rh="true" rel="alternate" href="https://wiki.hlcyn.org/devices/gale" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Redmi 13C/POCO C65 (gale)","item":"https://wiki.hlcyn.org/devices/gale"}]}</script><link rel="stylesheet" href="/assets/css/styles.6a2c314d.css">
-<script src="/assets/js/runtime~main.4ff37358.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.663cdd81.js" defer="defer"></script>
 <script src="/assets/js/main.3c1666c8.js" defer="defer"></script>
 </head>
 <body>
@@ -29,27 +29,20 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="installation-guide">Installation Guide<a href="#installation-guide" class="hash-link" aria-label="Direct link to Installation Guide" title="Direct link to Installation Guide" translate="no">​</a></h2>
 <div class="theme-admonition theme-admonition-caution admonition_xJq3 alert alert--warning"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8.893 1.5c-.183-.31-.52-.5-.887-.5s-.703.19-.886.5L.138 13.499a.98.98 0 0 0 0 1.001c.193.31.53.501.886.501h13.964c.367 0 .704-.19.877-.5a1.03 1.03 0 0 0 .01-1.002L8.893 1.5zm.133 11.497H6.987v-2.003h2.039v2.003zm0-3.004H6.987V5.987h2.039v4.006z"></path></svg></span>caution</div><div class="admonitionContent_BuS1"><ul>
 <li class="">Make sure to backup your data before proceeding.</li>
-<li class="">Firmware with 4.19 kernel is required (OS1.0.5.0.UGPMIXM is recommended).</li>
+<li class="">Firmware with 4.19 kernel is required for 16.2 and 17.0 (before december 2026) (OS1.0.5.0.UGPMIXM is recommended).</li>
+<li class="">Firmware with 6.6 kernel is required for 17.0+ (after december 2026) (OS2.0.209.0.VGPMIXM is recommended).</li>
 </ul></div></div>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="method-1-web-flasher-recommended">Method 1: Web Flasher (Recommended)<a href="#method-1-web-flasher-recommended" class="hash-link" aria-label="Direct link to Method 1: Web Flasher (Recommended)" title="Direct link to Method 1: Web Flasher (Recommended)" translate="no">​</a></h3>
-<p>The easiest way to install Halcyon is via our browser-based Web Flasher.</p>
-<ol>
-<li class="">Reboot your device into <strong>Fastboot mode</strong> (Power + Volume Down).</li>
-<li class="">Connect your device to your PC via USB.</li>
-<li class="">Open the <a href="https://flash.hlcyn.org" target="_blank" rel="noopener noreferrer" class="">Halcyon Web Flasher</a> in a Chromium-based browser (Chrome, Edge, or Brave).</li>
-<li class="">Select <strong>Redmi 13C/POCO C65 (gale)</strong> from the device list.</li>
-<li class="">Click <strong>Connect Device</strong> and follow the on-screen instructions to complete the installation.</li>
-</ol>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="method-2-fastboot-package-manual">Method 2: Fastboot Package (Manual)<a href="#method-2-fastboot-package-manual" class="hash-link" aria-label="Direct link to Method 2: Fastboot Package (Manual)" title="Direct link to Method 2: Fastboot Package (Manual)" translate="no">​</a></h3>
-<p>If you prefer to flash using a manual script from your computer, you can use the Fastboot package. Refer to <a class="" href="/fastboot-package">this document</a> for more information on how to flash using Fastboot packages.</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="method-3-recovery-installation-adb-sideload">Method 3: Recovery Installation (ADB Sideload)<a href="#method-3-recovery-installation-adb-sideload" class="hash-link" aria-label="Direct link to Method 3: Recovery Installation (ADB Sideload)" title="Direct link to Method 3: Recovery Installation (ADB Sideload)" translate="no">​</a></h3>
-<p>This method involves flashing a custom recovery first, then sideloading the ROM package.</p>
-<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="step-1-installing-recovery">Step 1: Installing Recovery<a href="#step-1-installing-recovery" class="hash-link" aria-label="Direct link to Step 1: Installing Recovery" title="Direct link to Step 1: Installing Recovery" translate="no">​</a></h4>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="66-base-rom">6.6 Base ROM<a href="#66-base-rom" class="hash-link" aria-label="Direct link to 6.6 Base ROM" title="Direct link to 6.6 Base ROM" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="method-1-recovery-installation-adb-sideload">Method 1: Recovery Installation (ADB Sideload)<a href="#method-1-recovery-installation-adb-sideload" class="hash-link" aria-label="Direct link to Method 1: Recovery Installation (ADB Sideload)" title="Direct link to Method 1: Recovery Installation (ADB Sideload)" translate="no">​</a></h3>
+<p>This method involves flashing a custom boot, lk and recovery first, then sideloading the ROM package.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="step-1-installing-boot-lk-and-recovery">Step 1: Installing Boot, LK and Recovery<a href="#step-1-installing-boot-lk-and-recovery" class="hash-link" aria-label="Direct link to Step 1: Installing Boot, LK and Recovery" title="Direct link to Step 1: Installing Boot, LK and Recovery" translate="no">​</a></h4>
 <ol>
 <li class="">Enter fastboot mode by using a key combination <code>Power + Vol Down</code>.</li>
 <li class="">Connect your device to your PC via USB.</li>
 <li class="">Verify that your PC detects the device with <code>fastboot devices</code>.</li>
-<li class="">Flash the recovery onto your device using <code>fastboot flash boot boot.img</code>.</li>
+<li class="">Flash the lk onto your device using <code>fastboot flash lk lk.img</code>.</li>
+<li class="">Flash the boot onto your device using <code>fastboot flash boot boot.img</code>.</li>
+<li class="">FLash the recovery onto your device using <code>fastboot flash vendor_boot vendor_boot.img</code>.</li>
 <li class="">Reboot into recovery mode by using <code>fastboot reboot recovery</code>.</li>
 </ol>
 <h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="step-2-installing-rom">Step 2: Installing ROM<a href="#step-2-installing-rom" class="hash-link" aria-label="Direct link to Step 2: Installing ROM" title="Direct link to Step 2: Installing ROM" translate="no">​</a></h4>
@@ -62,7 +55,28 @@
 <li class="">Sideload the ROM using the following command:</li>
 </ol>
 <div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#F8F8F2;--prism-background-color:#282A36"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="color:#F8F8F2;background-color:#282A36"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#F8F8F2"><span class="token plain">adb sideload ota-halcyon_gale-xxxxx.zip</span><br></div></code></pre></div></div>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="419-base-rom">4.19 Base ROM<a href="#419-base-rom" class="hash-link" aria-label="Direct link to 4.19 Base ROM" title="Direct link to 4.19 Base ROM" translate="no">​</a></h3>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="method-1-recovery-installation-adb-sideload-1">Method 1: Recovery Installation (ADB Sideload)<a href="#method-1-recovery-installation-adb-sideload-1" class="hash-link" aria-label="Direct link to Method 1: Recovery Installation (ADB Sideload)" title="Direct link to Method 1: Recovery Installation (ADB Sideload)" translate="no">​</a></h3>
+<p>This method involves flashing a custom recovery first, then sideloading the ROM package.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="step-1-installing-recovery">Step 1: Installing Recovery<a href="#step-1-installing-recovery" class="hash-link" aria-label="Direct link to Step 1: Installing Recovery" title="Direct link to Step 1: Installing Recovery" translate="no">​</a></h4>
+<ol>
+<li class="">Enter fastboot mode by using a key combination <code>Power + Vol Down</code>.</li>
+<li class="">Connect your device to your PC via USB.</li>
+<li class="">Verify that your PC detects the device with <code>fastboot devices</code>.</li>
+<li class="">Flash the recovery onto your device using <code>fastboot flash boot boot.img</code>.</li>
+<li class="">Reboot into recovery mode by using <code>fastboot reboot recovery</code>.</li>
+</ol>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="step-2-installing-rom-1">Step 2: Installing ROM<a href="#step-2-installing-rom-1" class="hash-link" aria-label="Direct link to Step 2: Installing ROM" title="Direct link to Step 2: Installing ROM" translate="no">​</a></h4>
+<ol>
+<li class="">Download the latest release of Halcyon.</li>
+<li class="">Reboot into recovery mode.</li>
+<li class="">Perform a <strong>Format data</strong>.</li>
+<li class="">Return to the main menu.</li>
+<li class="">Select <strong>Apply update &gt; Apply from ADB</strong>.</li>
+<li class="">Sideload the ROM using the following command:</li>
+</ol>
+<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#F8F8F2;--prism-background-color:#282A36"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="color:#F8F8F2;background-color:#282A36"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#F8F8F2"><span class="token plain">adb sideload ota-halcyon_gale-xxxxx.zip</span><br></div></code></pre></div></div>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="troubleshooting">Troubleshooting<a href="#troubleshooting" class="hash-link" aria-label="Direct link to Troubleshooting" title="Direct link to Troubleshooting" translate="no">​</a></h2>
-<p>If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.</p></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#device-information" class="table-of-contents__link toc-highlight">Device Information</a></li><li><a href="#installation-guide" class="table-of-contents__link toc-highlight">Installation Guide</a><ul><li><a href="#method-1-web-flasher-recommended" class="table-of-contents__link toc-highlight">Method 1: Web Flasher (Recommended)</a></li><li><a href="#method-2-fastboot-package-manual" class="table-of-contents__link toc-highlight">Method 2: Fastboot Package (Manual)</a></li><li><a href="#method-3-recovery-installation-adb-sideload" class="table-of-contents__link toc-highlight">Method 3: Recovery Installation (ADB Sideload)</a></li></ul></li><li><a href="#troubleshooting" class="table-of-contents__link toc-highlight">Troubleshooting</a></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer"><div class="container container-fluid"><div class="footer__bottom text--center"><div class="footer__copyright">© 2026 Halcyon Project. <br> Android is a trademark of Google LLC.</div></div></div></footer></div>
+<p>If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.</p></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#device-information" class="table-of-contents__link toc-highlight">Device Information</a></li><li><a href="#installation-guide" class="table-of-contents__link toc-highlight">Installation Guide</a><ul><li><a href="#66-base-rom" class="table-of-contents__link toc-highlight">6.6 Base ROM</a></li><li><a href="#method-1-recovery-installation-adb-sideload" class="table-of-contents__link toc-highlight">Method 1: Recovery Installation (ADB Sideload)</a></li><li><a href="#419-base-rom" class="table-of-contents__link toc-highlight">4.19 Base ROM</a></li><li><a href="#method-1-recovery-installation-adb-sideload-1" class="table-of-contents__link toc-highlight">Method 1: Recovery Installation (ADB Sideload)</a></li></ul></li><li><a href="#troubleshooting" class="table-of-contents__link toc-highlight">Troubleshooting</a></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer"><div class="container container-fluid"><div class="footer__bottom text--center"><div class="footer__copyright">© 2026 Halcyon Project. <br> Android is a trademark of Google LLC.</div></div></div></footer></div>
 </body>
 </html>
