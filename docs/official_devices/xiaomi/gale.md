@@ -28,22 +28,39 @@ title: "Redmi 13C/POCO C65 (gale)"
 ## Installation Guide
 :::caution
 - Make sure to backup your data before proceeding.
-- Firmware with 4.19 kernel is required (OS1.0.5.0.UGPMIXM is recommended).
+- Firmware with 4.19 kernel is required for 16.2 and 17.0 (before december 2026) (OS1.0.5.0.UGPMIXM is recommended).
+- Firmware with 6.6 kernel is required for 17.0+ (after december 2026) (OS2.0.209.0.VGPMIXM is recommended).
 :::
 
-### Method 1: Web Flasher (Recommended)
-The easiest way to install Halcyon is via our browser-based Web Flasher. 
+### 6.6 Base ROM
 
-1. Reboot your device into **Fastboot mode** (Power + Volume Down).
+### Method 1: Recovery Installation (ADB Sideload)
+This method involves flashing a custom boot, lk and recovery first, then sideloading the ROM package.
+
+#### Step 1: Installing Boot, LK and Recovery
+1. Enter fastboot mode by using a key combination `Power + Vol Down`.
 2. Connect your device to your PC via USB.
-3. Open the [Halcyon Web Flasher](https://flash.hlcyn.org) in a Chromium-based browser (Chrome, Edge, or Brave).
-4. Select **Redmi 13C/POCO C65 (gale)** from the device list.
-5. Click **Connect Device** and follow the on-screen instructions to complete the installation.
+3. Verify that your PC detects the device with `fastboot devices`.
+4. Flash the lk onto your device using `fastboot flash lk lk.img`.
+5. Flash the boot onto your device using `fastboot flash boot boot.img`.
+6. FLash the recovery onto your device using `fastboot flash vendor_boot vendor_boot.img`.
+7. Reboot into recovery mode by using `fastboot reboot recovery`.
 
-### Method 2: Fastboot Package (Manual)
-If you prefer to flash using a manual script from your computer, you can use the Fastboot package. Refer to [this document](/fastboot-package) for more information on how to flash using Fastboot packages.
+#### Step 2: Installing ROM
+1. Download the latest release of Halcyon.
+2. Reboot into recovery mode.
+3. Perform a **Format data**.
+4. Return to the main menu.
+5. Select **Apply update > Apply from ADB**.
+6. Sideload the ROM using the following command:
+```bash
+adb sideload ota-halcyon_gale-xxxxx.zip
+```
 
-### Method 3: Recovery Installation (ADB Sideload)
+
+### 4.19 Base ROM
+
+### Method 1: Recovery Installation (ADB Sideload)
 This method involves flashing a custom recovery first, then sideloading the ROM package.
 
 #### Step 1: Installing Recovery
