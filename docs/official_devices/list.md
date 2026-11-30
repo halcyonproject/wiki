@@ -56,5 +56,6 @@ sidebar_class_name: hidden
 - [POCO X3 / POCO X3 NFC (surya)](/devices/surya)
 - [Redmi Note 14 4G (tanzanite)](/devices/tanzanite)
 - [POCO X3 Pro (vayu)](/devices/vayu)
+- [Redmi Pad SE (xun)](/devices/xun)
 
 Refer to [this document](/devices/deprecated) for a list of previously supported devices.
