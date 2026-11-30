@@ -38,6 +38,7 @@ sidebar_class_name: hidden
 
 ### Samsung
 - [Galaxy A52 4G (a52q)](/devices/a52q)
+- [Galaxy A55 5G (a55x)](/devices/a55x)
 - [Galaxy A72 (a72q)](/devices/a72q)
 - [Galaxy S20 FE 4G (r8s)](/devices/r8s)
 
