@@ -49,6 +49,7 @@ sidebar_class_name: hidden
 - [Mi 8 (dipper)](/devices/dipper)
 - [Redmi Note 13 Pro 4G / POCO M6 Pro 4G (emerald)](/devices/emerald)
 - [Redmi 13C/POCO C65 (gale)](/devices/gale)
+- [Redmi Note 13 Pro 5G / POCO X6 5G (garnet)](/devices/garnet)
 - [POCO X8 Pro / Redmi Turbo 5 (klee)](/devices/klee)
 - [Redmi 9T / 9T NFC / 8 Power/Note 9 4G (lime)](/devices/lime)
 - [Mi 8 Lite (platina)](/devices/platina)

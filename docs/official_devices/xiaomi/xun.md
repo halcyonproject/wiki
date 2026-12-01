@@ -48,7 +48,7 @@ This method involves flashing a custom recovery first, then sideloading the ROM 
 1. Enter fastboot mode by using a key combination `Power + Vol Down`.
 2. Connect your device to your PC via USB.
 3. Verify that your PC detects the device with `fastboot devices`.
-4. Flash the recovery image onto your device using `fastboot flash recovery --slot=all recovery.img`.
+4. Flash the recovery image onto your device using `fastboot flash recovery recovery.img`.
 5. Reboot into recovery mode by typing `fastboot reboot` in command line then hold `Power + Vol Up`.
 
 #### Step 2: Installing ROM

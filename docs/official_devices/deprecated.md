@@ -28,7 +28,6 @@ The devices listed below have been dropped and will no longer receive updates un
 - [POCO F3 / Mi 11x / Redmi K40 (alioth)](/devices/alioth)
 - [POCO M3 Pro/Redmi Note 10T/10 5G/11 SE (camellia)](/devices/camellia)
 - [Redmi Note 11S / POCO M4 Pro (fleur)](/devices/fleur)
-- [Redmi Note 13 Pro 5G / POCO X6 5G (garnet)](/devices/garnet)
 - [Redmi Note 8/8T (ginkgo/willow)](/devices/ginkgo)
 - [Xiaomi Mi 11i/11X Pro/Redmi K40 Pro+ (haydn)](/devices/haydn)
 - [Xiaomi 11 Lite 5G NE (lisa)](/devices/lisa)
