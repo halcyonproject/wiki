@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Redmi Note 10S / 11SE India / POCO M5s (rosemary) | Halcyon Wiki</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://wiki.hlcyn.org/devices/rosemary"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Redmi Note 10S / 11SE India / POCO M5s (rosemary) | Halcyon Wiki"><meta data-rh="true" name="description" content="Device Information"><meta data-rh="true" property="og:description" content="Device Information"><link data-rh="true" rel="icon" href="/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://wiki.hlcyn.org/devices/rosemary"><link data-rh="true" rel="alternate" href="https://wiki.hlcyn.org/devices/rosemary" hreflang="en"><link data-rh="true" rel="alternate" href="https://wiki.hlcyn.org/devices/rosemary" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Redmi Note 10S / 11SE India / POCO M5s (rosemary)","item":"https://wiki.hlcyn.org/devices/rosemary"}]}</script><link rel="stylesheet" href="/assets/css/styles.6a2c314d.css">
-<script src="/assets/js/runtime~main.43dd2995.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.8127cfc4.js" defer="defer"></script>
 <script src="/assets/js/main.ffc9cf52.js" defer="defer"></script>
 </head>
 <body>
@@ -49,6 +49,10 @@
 <li class="">Enter fastboot mode by using a key combination <code>Power + Vol Down</code>.</li>
 <li class="">Connect your device to your PC via USB.</li>
 <li class="">Verify that your PC detects the device with <code>fastboot devices</code>.</li>
+<li class="">If you&#x27;re flashing from <strong>4.14 kernel firmware</strong>, flash <strong>dtbo</strong> and <strong>lk</strong> with the following commands:</li>
+</ol>
+<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#F8F8F2;--prism-background-color:#282A36"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="color:#F8F8F2;background-color:#282A36"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#F8F8F2"><span class="token plain">fastboot flash dtbo dtbo.img</span><br></div><div class="token-line" style="color:#F8F8F2"><span class="token plain">fastboot flash lk lk.img</span><br></div></code></pre></div></div>
+<ol start="5">
 <li class="">Flash the recovery onto your device using <code>fastboot flash boot boot.img</code>.</li>
 <li class="">Reboot into recovery mode by using <code>fastboot reboot recovery</code>.</li>
 </ol>
