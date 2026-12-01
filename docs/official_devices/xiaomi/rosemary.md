@@ -50,8 +50,13 @@ This method involves flashing a custom recovery first, then sideloading the ROM 
 1. Enter fastboot mode by using a key combination `Power + Vol Down`.
 2. Connect your device to your PC via USB.
 3. Verify that your PC detects the device with `fastboot devices`.
-4. Flash the recovery onto your device using `fastboot flash boot boot.img`.
-5. Reboot into recovery mode by using `fastboot reboot recovery`.
+4. If you're flashing from **4.14 kernel firmware**, flash **dtbo** and **lk** with the following commands:
+```bash
+fastboot flash dtbo dtbo.img
+fastboot flash lk lk.img
+```
+5. Flash the recovery onto your device using `fastboot flash boot boot.img`.
+6. Reboot into recovery mode by using `fastboot reboot recovery`.
 
 #### Step 2: Installing ROM
 1. Download the latest release of Halcyon.
