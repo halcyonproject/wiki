@@ -18,7 +18,7 @@ title: "Mi 8 (dipper)"
 - **Display:** 6.21 inches, Super AMOLED, 1080 x 2248 pixels
 - **Rear Camera:** 12 MP (f/1.8, 1/2.55", 1.4 μm, 4-axis OIS, dual-pixel PDAF) + 12 MP (f/2.4, 1/3.4", 1.0 μm), 2x optical zoom, dual pixel phase detection autofocus, dual-LED flash
 - **Front Camera:** 20 MP (f/2.0, 1.8 μm), 1080p
-- **Halcyon Version:** Bloom
+- **Halcyon Version:** Bloom, Calla
 - **Maintainer:** neroices
 :::
 
