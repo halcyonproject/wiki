@@ -22,6 +22,10 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 - **MUST** keep all files up to date with the latest changes from the core Halcyon source.
 - **MUST NOT** add unsupported or unapproved features that deviate from Halcyon’s philosophy.
 
+### Partition Filesystem
+- **MAY** use **EROFS** for **GMS** builds.
+- **MUST** use **ext4** for **Vanilla** builds. EROFS is not allowed on Vanilla builds.
+
 ## Ported Features from Stock ROM
 Halcyon allows the inclusion of certain ported features from the stock ROM of a device, with some restrictions to ensure consistency, avoid duplication, and maintain the clean, stock-like experience of the ROM.
 

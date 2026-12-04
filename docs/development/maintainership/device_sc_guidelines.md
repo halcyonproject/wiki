@@ -20,6 +20,7 @@ Device trees for Halcyon:
 - **MUST NOT** remove packages that are included in the ROM by default.  
 - **MUST NOT** include overlays unrelated to the device (e.g., QS tile order).  
 - **MUST** have enforcing SELinux.  
+- **MUST** use **ext4** for **Vanilla** builds (**EROFS** **MAY** be used for **GMS** builds; see [Technical Guidelines](/development/maintainership/tech_guidelines#partition-filesystem)).  
 - **MAY** include OEM camera ports.
 - **SHOULD** follow **AOSP directory and naming structure**.
 - **SHOULD NOT** use **dirty hacks** or hardcoded paths (e.g., `system/etc/hosts` redirection).
