@@ -27,7 +27,7 @@ title: "Redmi Note 14 5G / 14 SE / 15R Pro / POCO M7 Pro 5G (beryl)"
 
 ## Installation Guide
 :::caution
-- Make sure to backup your data before proceeding.
+- Make sure to back up your data before proceeding.
 - ***BREAKING CHANGES!!!*** Builds from August 2026 and onwards will be moving to **6.12 kernel base / OS 3.0.3xx**.
 - **Firmware version 3.0.302.0 WOQMIXM** is required for builds from August 2026 and onwards.
 :::
@@ -36,8 +36,8 @@ title: "Redmi Note 14 5G / 14 SE / 15R Pro / POCO M7 Pro 5G (beryl)"
 1. Enter fastboot mode by using a key combination `Power + Vol Down`.
 2. Connect your device to your PC via USB.
 3. Verify that your PC detects the device with `fastboot devices`.
-4. Flash the boot image onto your device using `fastboot flash vendor_boot --slot=all vendor_boot.img`.
-5. Reboot into recovery mode by typing `fastboot reboot` in command line then hold `Power + Vol Up`.
+4. Flash the vendor boot image onto your device using `fastboot flash vendor_boot --slot=all vendor_boot.img`.
+5. Reboot into recovery mode by typing `fastboot reboot` in the command line then hold `Power + Vol Up`.
 
 ### Installing ROM
 1. Download the latest release of Halcyon.
@@ -52,4 +52,4 @@ adb sideload ota-halcyon_beryl-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

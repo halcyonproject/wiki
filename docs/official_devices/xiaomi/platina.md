@@ -26,7 +26,7 @@ title: "Mi 8 Lite (platina)"
 
 ## Installation Guide
 :::caution
-- Make sure to backup your data before proceeding.
+- Make sure to back up your data before proceeding.
 - Firmware version V12.0.3.0.QDTMIXM is required.
 :::
 
@@ -39,8 +39,8 @@ title: "Mi 8 Lite (platina)"
 ### Flashing Preparation
 1. Enter fastboot mode by using a key combination `Power + Vol Down`.
 2. Connect your device to your PC via USB.
-3. Download `super_empty.img` from Download page.
-4. Flash super empty tp enable retrofit dynamic partition
+3. Download `super_empty.img` from the Download page.
+4. Flash super empty to enable retrofit dynamic partitions
 ```bash
 fastboot wipe-super super_empty.img
 ```
@@ -59,4 +59,4 @@ adb sideload ota-halcyon_platina-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

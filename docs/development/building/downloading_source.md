@@ -7,11 +7,9 @@ pagination_prev: null
 
 ## Setting Up the Repo Tool
 
-Ensure you have the Repo tool installed. If not, you can install it using the following command:
+Ensure you have the Repo tool installed. If you don't have it already, you can install it using the following commands:
 
-if you don't have it already:
-
-Create a `.bin` directory
+Create a `~/bin` directory
    ```
    mkdir ~/bin
    ```
@@ -45,7 +43,7 @@ repo init -u https://github.com/halcyonproject/manifest -b 16.2 --git-lfs
 ```
 
 :::info
-Since we've update to our versioning and source code branching system, every branch follows a clear format: `Android Version.Update Number` (e.g., 14.3 for QPR3).
+Since we've updated our versioning and source code branching system, every branch follows a clear format: `Android Version.Update Number` (e.g., 14.3 for Android 14 QPR3).
 :::
 
 This command initializes the Repo tool with the URL of the Halcyon Project repository.

@@ -6,25 +6,29 @@ sidebar_position: 5
 
 # Applying for Official Maintainership
 
-**Congratulations on successfully booting Halcyon on your device!** You are one step away from bringing **Enchanted** builds to your users. Joining the official team means your device will receive our premier features, and a spot in our official repository.
+If you have a working, stable unofficial build of Halcyon for your device and want to maintain it officially, follow the steps below to submit your application.
 
----
+## 1. Review Requirements and Guidelines
 
-### 1. Verify Requirements
-Before applying, ensure your device sources and build stability align with our [Maintainership Requirements](/development/maintainership/requirements). Every **Enchanted** build must meet these quality standards.
+Before applying, make sure your device sources, build quality, and maintenance commitment meet all project standards:
 
-### 2. Create a Halcyon Account
-You will need an official identity within our ecosystem. Register via [@HanabiChanBot](https://t.me/HanabiChanBot) on Telegram by typing:
+- [Requirements](/development/maintainership/requirements)
+- [Device Source Code Guidelines](/development/maintainership/device-guidelines)
+- [Technical Guidelines](/development/maintainership/tech_guidelines)
+- [Code of Conduct](/development/maintainership/coc)
 
-> `/register USERNAME`
+## 2. Register a Halcyon Account
 
-### 3. Submit the Application
-Once registered, fill out the formal maintainership form at our portal:
-👉 **[scipio.hlcyn.org](https://scipio.hlcyn.org/)**
+Register an account via [@HanabiChanBot](https://t.me/HanabiChanBot) on Telegram using the following command:
 
----
+```
+/register USERNAME
+```
 
-### Next Steps
-Our team will review your submission and evaluate your device's performance. If everything looks stable, we’ll reach out to welcome you to the team and help you transition your work into an official **Enchanted** build.
+## 3. Submit Your Application
 
-See you soon in the Maintainers Chat!
+Once your account is registered, fill out the maintainership application form at [scipio.hlcyn.org](https://scipio.hlcyn.org/).
+
+## Review Process
+
+The core team will review your application, device sources, and unofficial build stability. If your submission is approved, we will reach out to help onboard your device for official builds.

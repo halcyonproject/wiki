@@ -25,13 +25,15 @@ title: "POCO M3 Pro/Redmi Note 10T/10 5G/11 SE (camellia)*"
 <a href="https://www.pling.com/p/2058150/" class="button button--primary">Get builds</a>
 
 ## Installation Guide
-caution Make sure to backup your data before proceeding. Make sure your either on MIUI 13+
+:::caution
+Make sure to back up your data before proceeding. Make sure you're on MIUI 13+
+:::
 
 ### Installing Recovery
 1. Enter fastboot mode by using a key combination `Power + Vol Down`.
 2. Connect your device to your PC via USB.
 4. Verify that your PC detects the device with `fastboot devices`.
-5. Flash the recovery onto your device using `fastboot flash boot boot.img`.
+5. Flash the boot image onto your device using `fastboot flash boot boot.img`.
 6. Reboot into recovery mode by holding `Power + Vol Up`.
 
 ### Installing ROM
@@ -40,11 +42,11 @@ caution Make sure to backup your data before proceeding. Make sure your either o
 3. Perform a Format data.
 4. Return to the main menu.
 5. Select Apply update > Apply from ADB.
-6. Now you can start sideloading by this command:
+6. Now you can start sideloading with this command:
 ```
-adb sideload halcyon_begonia-xxxxx.zip
+adb sideload halcyon_camellia-xxxxx.zip
 ```
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

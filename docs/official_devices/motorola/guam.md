@@ -49,7 +49,7 @@ This method involves flashing a custom recovery first, then sideloading the ROM 
 1. Enter the bootloader mode by holding **Power + Volume Down**.
 2. Connect your device to your PC via USB.
 3. Verify that your PC detects the device using `fastboot devices`.
-4. Flash the vendor boot image onto your device using `fastboot flash recovery recovery.img`.
+4. Flash the recovery image onto your device using `fastboot flash recovery recovery.img`.
 5. Flash the dtbo image onto your device using `fastboot flash dtbo dtbo.img`.
 6. Reboot into the newly installed recovery mode by typing `fastboot reboot recovery` in the command line, or by navigating through the bootloader and choosing `Reboot to recovery`.
 

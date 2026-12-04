@@ -27,7 +27,7 @@ title: "Redmi 9 (lancelot)*"
 
 ## Installation Guide
 :::caution
-Make sure to backup your data before proceeding.
+Make sure to back up your data before proceeding.
 :::
 
 ### Installing Recovery
@@ -43,11 +43,11 @@ Make sure to backup your data before proceeding.
 3. Perform a Format data.
 4. Return to the main menu.
 5. Select Apply update > Apply from ADB.
-6. Now you can start sideloading by this command:
+6. Now you can start sideloading with this command:
 ```
 adb sideload halcyon_lancelot-xxxxx.zip
 ```
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

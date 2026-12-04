@@ -46,7 +46,7 @@ Before proceeding, please ensure you are on the Android 16 Stock ROM.
 3. Perform a Format data.
 4. Return to the main menu.
 5. Select Apply update > Apply from ADB.
-6. Now you can start sideloading by this command:
+6. Now you can start sideloading with this command:
 
 ```
 adb sideload ota-halcyon_husky-xxxxx.zip
@@ -54,4 +54,4 @@ adb sideload ota-halcyon_husky-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

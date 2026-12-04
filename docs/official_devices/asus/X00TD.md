@@ -26,7 +26,7 @@ title: "Asus Zenfone Max Pro M1"
 
 ## Installation Guide
 :::caution
-Make sure to backup your data before proceeding.
+Make sure to back up your data before proceeding.
 :::
 
 ### Recovery Installation (ADB Sideload)
@@ -52,4 +52,4 @@ adb sideload ota-halcyon_X00TD-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

@@ -52,7 +52,7 @@ This method involves flashing a custom recovery first, then sideloading the ROM 
 3. Verify that your PC detects the device using `fastboot devices`.
 4. Flash the boot image onto your device using `fastboot flash boot boot.img`.
 5. Flash the vendor boot image onto your device using `fastboot flash vendor_boot vendor_boot.img`.
-6. Reboot into recovery mode by typing `fastboot reboot recovery` in command line or navigate through bootloader and choose `Reboot to recovery`.
+6. Reboot into recovery mode by typing `fastboot reboot recovery` in the command line or navigate through bootloader and choose `Reboot to recovery`.
 
 #### Step 2: Flashing Preparation
 :::caution

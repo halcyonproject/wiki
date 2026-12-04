@@ -22,11 +22,11 @@ title: "POCO M2 Pro / Redmi Note 9S / Redmi Note 9 Pro / Redmi Note 9 Pro Max / 
 - **Maintainer:**
 :::
 
-<a href="https://get.hlcyn.org/builds/muatoll/" class="button button--primary">Get builds</a>
+<a href="https://get.hlcyn.org/builds/miatoll/" class="button button--primary">Get builds</a>
 
 ## Installation Guide
 :::caution
-- Make sure to backup your data before proceeding.
+- Make sure to back up your data before proceeding.
 :::
 
 ### Installing Recovery
@@ -49,4 +49,4 @@ adb sideload ota-halcyon_miatoll-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

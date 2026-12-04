@@ -26,7 +26,7 @@ title: "Xiaomi 11 Lite 5G NE (lisa)*"
 
 ## Installation Guide
 :::caution
-Make sure to backup your data before proceeding.
+Make sure to back up your data before proceeding.
 :::
 
 ### Installing Recovery
@@ -36,7 +36,7 @@ Make sure to backup your data before proceeding.
 5. Flash the boot image onto your device using `fastboot flash boot boot.img`.
 6. Flash the vendor_boot image onto your device using `fastboot flash vendor_boot vendor_boot.img`.
 7. Flash the dtbo image onto your device using `fastboot flash dtbo dtbo.img`.
-8. Reboot into recovery mode by typing `fastboot reboot recovey` in command line or by holding `Power + Vol Up`.
+8. Reboot into recovery mode by typing `fastboot reboot recovery` in the command line or by holding `Power + Vol Up`.
 
 ### Installing ROM
 1. Download the latest release of Halcyon.
@@ -44,11 +44,11 @@ Make sure to backup your data before proceeding.
 3. Perform a Format data.
 4. Return to the main menu.
 5. Select Apply Update > Apply from ADB.
-6. Now you can start sideloading by this command:
+6. Now you can start sideloading with this command:
 ```
 adb sideload halcyon_lisa-xxxxx.zip
 ```
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

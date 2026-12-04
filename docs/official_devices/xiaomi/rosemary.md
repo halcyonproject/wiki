@@ -27,7 +27,7 @@ title: "Redmi Note 10S / 11SE India / POCO M5s (rosemary)"
 
 ## Installation Guide
 :::caution
-- Make sure to backup your data before proceeding.
+- Make sure to back up your data before proceeding.
 - Firmware version 14.0.17.0.TFFMIXM is required.
 :::
 
@@ -71,4 +71,4 @@ adb sideload ota-halcyon_rosemary-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

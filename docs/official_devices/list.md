@@ -24,7 +24,7 @@ sidebar_class_name: hidden
 ### Motorola
 - [g84 5G (bangkk)](/devices/bangkk)
 - [g32 (devon)](/devices/devon)
-- [g34 / g45 5G (fogos)](/devices/fogos)
+- [g34 / g35 5G (fogos)](/devices/fogos)
 - [e7 plus (guam)](/devices/guam)
 - [g52 (rhode)](/devices/rhode)
 - [g82 5G (rhodep)](/devices/rhodep)
@@ -51,7 +51,7 @@ sidebar_class_name: hidden
 - [Redmi 13C/POCO C65 (gale)](/devices/gale)
 - [Redmi Note 13 Pro 5G / POCO X6 5G (garnet)](/devices/garnet)
 - [POCO X8 Pro / Redmi Turbo 5 (klee)](/devices/klee)
-- [Redmi 9T / 9T NFC / 8 Power/Note 9 4G (lime)](/devices/lime)
+- [Redmi 9T / 9T NFC / 9 Power / Note 9 4G (lime)](/devices/lime)
 - [Mi 8 Lite (platina)](/devices/platina)
 - [POCO X7 Pro / Redmi Turbo 4 (rodin)](/devices/rodin)
 - [Redmi Note 10S / 11SE India / POCO M5s (rosemary)](/devices/rosemary)

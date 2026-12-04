@@ -52,7 +52,7 @@ Before proceeding, please remove all lockscreen security (PIN, password, pattern
 ```
 heimdall flash --RECOVERY recovery.img
 ```
-5. As soon as device reboots, keep usb cable connected and press and hold `Power + Volume Up` keys in order to boot into newly flashed recovery.
+5. As soon as the device reboots, keep the USB cable connected and press and hold the `Power + Volume Up` keys in order to boot into the newly flashed recovery.
 
 ### Installing ROM
 
@@ -61,7 +61,7 @@ heimdall flash --RECOVERY recovery.img
 3. Perform a Format data.
 4. Return to the main menu.
 5. Select Apply update > Apply from ADB.
-6. Now you can start sideloading by this command:
+6. Now you can start sideloading with this command:
 
 ```
 adb sideload ota-halcyon_r8s-xxxxx.zip
@@ -69,4 +69,4 @@ adb sideload ota-halcyon_r8s-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

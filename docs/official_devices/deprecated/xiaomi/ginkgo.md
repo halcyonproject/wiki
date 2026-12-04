@@ -27,11 +27,11 @@ title: "Redmi Note 8/8T (ginkgo/willow)"
 # Installation Guide
 
 :::danger
-These builds are only for Redmi Note 8 and 8T, released in 2019. It will **NOT** support the Redmi Note 8 released in 2021.
+These builds are only for Redmi Note 8 and 8T, released in 2019. They will **NOT** support the Redmi Note 8 released in 2021.
 :::
 
 :::caution
-- Make sure to backup your data before proceeding.
+- Make sure to back up your data before proceeding.
 :::
 
 ### Installing Recovery
@@ -54,4 +54,4 @@ adb sideload ota-halcyon_ginkgo-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

@@ -20,7 +20,7 @@ The maintainers:
 - **MUST NOT** include any modifications such as Audio Mods (e.g., Dolby, Dirac, ViperFX4Android) or third-party cameras (e.g., GCam) unless they are ported from the stock ROM of the device being maintained.
 - **MUST** provide regular updates to the project, with a minimum frequency of one update per month.
 - **MUST** actively participate in discussions regarding the project, especially when decisions affect the devices they maintain.
-- **MUST** actively participate in project development, particularly in fixing  broken code that related and miht causes ome isue/torubles on the device that being maintained.
+- **MUST** actively participate in project development, particularly in fixing broken code that is related to and might cause issues/troubles on the device being maintained.
 - **MUST** thoroughly test new updates on their device(s) before submitting builds to ensure stability and functionality.
 - **MUST** document any changes or additions made to the device trees, vendor files, or kernel, providing detailed commit messages to ensure transparency.
 - **MUST** follow the project's standard build guidelines and not deviate from the agreed-upon setup without discussing with the core team.

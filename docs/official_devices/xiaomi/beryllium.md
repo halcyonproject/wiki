@@ -26,7 +26,7 @@ title: "POCO F1 (beryllium)"
 
 ## Installation Guide
 :::caution
-- Make sure to backup your data before proceeding.
+- Make sure to back up your data before proceeding.
 :::
 
 ### Installing Recovery
@@ -49,4 +49,4 @@ adb sideload ota-halcyon_beryllium-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

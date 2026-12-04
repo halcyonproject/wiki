@@ -30,16 +30,16 @@ title: "Redmi Note 14 4G (tanzanite)"
 ## Installation Guide
 
 :::caution
-- Make sure to backup your data before proceeding.
-- Make sure you are on HyperOS **OS2.0.214.0.VOGEUXM** before flashing, if you are on HyperOS 3 and up, it's mandatory to downgrade.
+- Make sure to back up your data before proceeding.
+- Make sure you are on HyperOS **OS2.0.214.0.VOGEUXM** before flashing. If you are on HyperOS 3 and up, it's mandatory to downgrade.
 :::
 
 ### Installing Recovery
 1. Enter fastboot mode by using a key combination `Power + Vol Down`.
 2. Connect your device to your PC via USB.
 3. Verify that your PC detects the device with `fastboot devices`.
-4. Flash the boot image onto your device using `fastboot flash vendor_boot --slot=all vendor_boot.img`.
-5. Reboot into recovery mode by typing `fastboot reboot` in command line then hold `Power + Vol Up`.
+4. Flash the vendor boot image onto your device using `fastboot flash vendor_boot --slot=all vendor_boot.img`.
+5. Reboot into recovery mode by typing `fastboot reboot` in the command line then hold `Power + Vol Up`.
 
 ### Installing ROM
 1. Download the latest release of Halcyon.
@@ -55,4 +55,4 @@ adb sideload ota-halcyon_tanzanite-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

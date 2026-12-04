@@ -29,7 +29,7 @@ title: "Redmi 11 Prime / POCO M5 (rock/stone)*"
 ## Installation Guide
 
 :::caution
-Make sure to backup your data before proceeding.
+Make sure to back up your data before proceeding.
 :::
 
 ### Installing Recovery
@@ -37,8 +37,8 @@ Make sure to backup your data before proceeding.
 1. Enter fastboot mode by using a key combination `Power + Vol Down`.
 2. Connect your device to your PC via USB.
 3. Verify that your PC detects the device with `fastboot devices`.
-4. Flash the boot image onto your device using `fastboot flash vendor_boot --slot=all vendor_boot.img`.
-5. Reboot into recovery mode by typing `fastboot reboot recovery` in command line or by holding `Power + Vol Up`.
+4. Flash the vendor_boot image onto your device using `fastboot flash vendor_boot --slot=all vendor_boot.img`.
+5. Reboot into recovery mode by typing `fastboot reboot recovery` in the command line or by holding `Power + Vol Up`.
 
 ### Installing ROM
 
@@ -47,7 +47,7 @@ Make sure to backup your data before proceeding.
 3. Perform a Format data.
 4. Return to the main menu.
 5. Select Apply update > Apply from ADB.
-6. Now you can start sideloading by this command:
+6. Now you can start sideloading with this command:
 
 ```
 adb sideload halcyon_rock-xxxxx.zip
@@ -55,4 +55,4 @@ adb sideload halcyon_rock-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

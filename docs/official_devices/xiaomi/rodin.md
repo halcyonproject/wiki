@@ -57,7 +57,7 @@ This method involves flashing a custom recovery first, then sideloading the ROM 
 3. Verify that your PC detects the device with `fastboot devices`.
 4. Flash the boot image onto your device using `fastboot flash boot --slot=all boot.img`.
 5. Flash the vendor boot image (recovery) onto your device using `fastboot flash vendor_boot --slot=all vendor_boot.img`.
-6. Reboot into recovery mode by typing `fastboot reboot` in command line then hold `Power + Vol Up`.
+6. Reboot into recovery mode by typing `fastboot reboot` in the command line then hold `Power + Vol Up`.
 
 #### Step 2: Installing ROM
 
@@ -74,4 +74,4 @@ adb sideload ota-halcyon_rodin-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

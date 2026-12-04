@@ -26,7 +26,7 @@ title: "Redmi 9T/9T NFC/9 Power/Note 9 4G (lime)"
 
 ## Installation Guide
 :::caution
-- Make sure to backup your data before proceeding.
+- Make sure to back up your data before proceeding.
 - Firmware version 14.0.5.0.SJQMIXM is required.
 :::
 
@@ -65,4 +65,4 @@ adb sideload ota-halcyon_lime-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

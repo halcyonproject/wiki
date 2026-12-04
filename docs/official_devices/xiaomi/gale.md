@@ -27,9 +27,9 @@ title: "Redmi 13C/POCO C65 (gale)"
 
 ## Installation Guide
 :::caution
-- Make sure to backup your data before proceeding.
-- Firmware with 4.19 kernel is required for 16.2 and 17.0 (before december 2026) (OS1.0.5.0.UGPMIXM is recommended).
-- Firmware with 6.6 kernel is required for 17.0+ (after december 2026) (OS2.0.209.0.VGPMIXM is recommended).
+- Make sure to back up your data before proceeding.
+- Firmware with 4.19 kernel is required for 16.2 and 17.0 (before December 2026) (OS1.0.5.0.UGPMIXM is recommended).
+- Firmware with 6.6 kernel is required for 17.0+ (after December 2026) (OS2.0.209.0.VGPMIXM is recommended).
 :::
 
 ### 6.6 Base ROM
@@ -43,7 +43,7 @@ This method involves flashing a custom boot, lk and recovery first, then sideloa
 3. Verify that your PC detects the device with `fastboot devices`.
 4. Flash the lk onto your device using `fastboot flash lk lk.img`.
 5. Flash the boot onto your device using `fastboot flash boot boot.img`.
-6. FLash the recovery onto your device using `fastboot flash vendor_boot vendor_boot.img`.
+6. Flash the recovery onto your device using `fastboot flash vendor_boot vendor_boot.img`.
 7. Reboot into recovery mode by using `fastboot reboot recovery`.
 
 #### Step 2: Installing ROM
@@ -83,4 +83,4 @@ adb sideload ota-halcyon_gale-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

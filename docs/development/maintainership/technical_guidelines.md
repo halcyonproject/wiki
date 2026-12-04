@@ -17,7 +17,7 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 ## Device Configuration
 - **MUST** maintain the device tree, vendor files, and kernel configuration according to upstream standards.
-- **MUST** have synchronized vendor tree with defined proproetary files in the device tree.
+- **MUST** have synchronized vendor tree with defined proprietary files in the device tree.
 - **MUST** ensure changes to the device configuration are properly tested before submitting builds.
 - **MUST** keep all files up to date with the latest changes from the core Halcyon source.
 - **MUST NOT** add unsupported or unapproved features that deviate from Halcyon’s philosophy.

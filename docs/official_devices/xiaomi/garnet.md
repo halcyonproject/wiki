@@ -26,7 +26,7 @@ title: "Redmi Note 13 Pro 5G / POCO X6 5G (garnet)"
 
 ## Installation Guide
 :::caution
-- Make sure to backup your data before proceeding.
+- Make sure to back up your data before proceeding.
 :::
 
 ### Method 1: Web Flasher (Recommended)
@@ -35,7 +35,7 @@ The easiest way to install Halcyon is via our browser-based Web Flasher.
 1. Reboot your device into **Fastboot mode** (Power + Volume Down).
 2. Connect your device to your PC via USB.
 3. Open the [Halcyon Web Flasher](https://flash.hlcyn.org) in a Chromium-based browser (Chrome, Edge, or Brave).
-4. Select **Redmi Pad SE (xun)** from the device list.
+4. Select **Redmi Note 13 Pro 5G / POCO X6 5G (garnet)** from the device list.
 5. Click **Connect Device** and follow the on-screen instructions to complete the installation.
 
 ### Method 2: Fastboot Package (Manual)
@@ -49,7 +49,7 @@ This method involves flashing a custom recovery first, then sideloading the ROM 
 2. Connect your device to your PC via USB.
 3. Verify that your PC detects the device with `fastboot devices`.
 4. Flash the recovery image onto your device using `fastboot flash recovery recovery.img`.
-5. Reboot into recovery mode by typing `fastboot reboot` in command line then hold `Power + Vol Up`.
+5. Reboot into recovery mode by typing `fastboot reboot` in the command line then hold `Power + Vol Up`.
 
 #### Step 2: Installing ROM
 1. Download the latest release of Halcyon.
@@ -64,4 +64,4 @@ adb sideload ota-halcyon_garnet-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

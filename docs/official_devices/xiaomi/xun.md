@@ -26,7 +26,7 @@ title: "Redmi Pad SE (xun)"
 
 ## Installation Guide
 :::caution
-- Make sure to backup your data before proceeding.
+- Make sure to back up your data before proceeding.
 :::
 
 ### Method 1: Web Flasher (Recommended)
@@ -49,7 +49,7 @@ This method involves flashing a custom recovery first, then sideloading the ROM 
 2. Connect your device to your PC via USB.
 3. Verify that your PC detects the device with `fastboot devices`.
 4. Flash the recovery image onto your device using `fastboot flash recovery recovery.img`.
-5. Reboot into recovery mode by typing `fastboot reboot` in command line then hold `Power + Vol Up`.
+5. Reboot into recovery mode by typing `fastboot reboot` in the command line then hold `Power + Vol Up`.
 
 #### Step 2: Installing ROM
 1. Download the latest release of Halcyon.
@@ -64,4 +64,4 @@ adb sideload ota-halcyon_xun-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

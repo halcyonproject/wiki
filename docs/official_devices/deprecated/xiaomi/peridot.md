@@ -26,7 +26,7 @@ title: "POCO F6 / Redmi Turbo 3 (peridot)"
 
 ## Installation Guide
 :::caution
-- Make sure to backup your data before proceeding.
+- Make sure to back up your data before proceeding.
 :::
 
 ### Fastboot package installation
@@ -41,8 +41,8 @@ If you want to install using the Fastboot package, the complete installation gui
 5. Flash the init_boot image onto your device using `fastboot flash init_boot init_boot.img`
 6. Flash the dtbo image onto your device using `fastboot flash dtbo dtbo.img`
 7. Flash the recovery image onto your device using `fastboot flash recovery recovery.img`.
-8. Flash the vendor_boot image onto your device using`fastboot flash vendor_boot vendor_boot.img`
-9. Reboot into recovery mode by typing `fastboot reboot recovery` in command line or by holding `Power + Vol Up`.
+8. Flash the vendor_boot image onto your device using `fastboot flash vendor_boot vendor_boot.img`
+9. Reboot into recovery mode by typing `fastboot reboot recovery` in the command line or by holding `Power + Vol Up`.
 
 ### Installing ROM
 1. Download the latest release of Halcyon.
@@ -57,4 +57,4 @@ adb sideload ota-halcyon_peridot-xxxxx.zip
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.

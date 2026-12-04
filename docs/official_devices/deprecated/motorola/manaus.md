@@ -26,12 +26,12 @@ title: "Motorola Edge 40 Neo (manaus)*"
 
 ## Installation Guide
 :::caution
-Make sure to backup your data before proceeding.
+Make sure to back up your data before proceeding.
 Make sure to flash the firmware to avoid bricks. 
 :::
 
 ### Installing Recovery
-1. Enter fastboot mode by using a key combination Power + Vol Down`.
+1. Enter fastboot mode by using a key combination `Power + Vol Down`.
 2. Connect your device to your PC via USB.
 3. Verify that your PC detects the device with `fastboot devices`.
 4. Flash the firmware using `fastboot update --skip-reboot manaus-a15-fw.zip`.
@@ -46,11 +46,11 @@ Make sure to flash the firmware to avoid bricks.
 3. Perform a Format data.
 4. Return to the main menu.
 5. Select Apply update > Apply from ADB.
-6. Now you can start sideloading by this command:
+6. Now you can start sideloading with this command:
 ```
 adb sideload halcyon_manaus-xxxxx.zip
 ```
 
 ## Troubleshooting
 
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+If you encounter any issues during or after the installation, feel free to ask in our chat group for solutions to common problems.
