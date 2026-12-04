@@ -8,6 +8,9 @@ sidebar_class_name: hidden
 
 The devices listed below have been dropped and will no longer receive updates unless a new maintainer takes over.
 
+### Advan
+- [X1 (X1/6781)](/devices/X1)
+
 ### Motorola
 - [Motorola Edge 40 Neo (manaus)](/devices/manaus)
 

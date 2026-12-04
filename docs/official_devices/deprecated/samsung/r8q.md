@@ -29,7 +29,7 @@ If your device has an **Exynos 990** processor (G780F), you need the **r8s** bui
 - **Rear Camera:** 12MP (wide), 12MP (ultrawide), 8MP (telephoto)
 - **Front Camera:** 32 MP (wide)
 - **Halcyon Version:** Bloom
-- **Maintainer:** [Yurumee](https://github.com/Yumeerin)
+- **Maintainer:**
   :::
 
 <a href="https://get.hlcyn.org/builds/r8q/" class="button button--primary">Get builds</a>
