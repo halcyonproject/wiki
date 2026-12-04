@@ -1,6 +1,6 @@
 ---
 slug: /development/building/build
-sidebar_position: 2
+sidebar_position: 3
 pagination_next: null
 ---
 
