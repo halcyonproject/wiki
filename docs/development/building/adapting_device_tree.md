@@ -44,3 +44,11 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.halcyon.device.lowend=true \
     ro.surface_flinger.blur_scale=0.5
 ```
+
+## 4. Shipping GMS / GApps
+
+By default, `WITH_GMS` is set to `false` (building a Vanilla image). To include GMS / GApps in your Halcyon build, export `WITH_GMS=true` before building:
+
+```bash
+export WITH_GMS=true
+```
