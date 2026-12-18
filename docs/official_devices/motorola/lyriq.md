@@ -34,10 +34,7 @@ Make sure to back up your data before proceeding.
 Make sure to flash the required firmware to avoid bricks.
 :::
 
-### Method 3: Recovery Installation (ADB Sideload)
-This method involves flashing a custom recovery first, then sideloading the ROM package.
-
-#### Step 1: Installing Recovery
+### Installing Recovery
 1. Enter bootloader mode by holding **Power + Volume Down**.
 2. Connect your device to your PC via USB.
 3. Verify that your PC detects the device using `fastboot devices`.
@@ -45,7 +42,7 @@ This method involves flashing a custom recovery first, then sideloading the ROM 
 5. Flash the vendor boot image onto your device using `fastboot flash vendor_boot vendor_boot.img`.
 6. Reboot into recovery mode by typing `fastboot reboot recovery` in the command line or navigate through bootloader and choose `Reboot to recovery`.
 
-#### Step 2: Installing the ROM
+### Installing the ROM
 1. Download the latest Halcyon build.
 2. Reboot into recovery mode.
 3. Perform a **Format Data**.
