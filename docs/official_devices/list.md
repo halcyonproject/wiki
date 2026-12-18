@@ -23,6 +23,7 @@ sidebar_class_name: hidden
 - [g32 (devon)](/devices/devon)
 - [g34 / g35 5G (fogos)](/devices/fogos)
 - [e7 plus (guam)](/devices/guam)
+- [Edge 40 (lyriq)](/devices/lyriq)
 - [g52 (rhode)](/devices/rhode)
 - [g82 5G (rhodep)](/devices/rhodep)
 
