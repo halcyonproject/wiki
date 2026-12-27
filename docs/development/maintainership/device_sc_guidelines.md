@@ -37,3 +37,12 @@ Kernel sources for Halcyon:
 - **SHOULD** maintain **consistency with device trees**, including `defconfig`.
 - **MUST** be able to boot **without modifications to init or recovery**.
 - **MUST** not break **DTBO or recovery boot**.
+
+### Kernel Maintenance and Porting Standards
+
+Halcyon welcomes the responsible use of AI tools in kernel development, provided contributors follow the [AI-Assisted Contribution Guidelines](/development/ai-guidelines). However, kernel trees **MUST** remain clean, verifiable, and maintainable. Automated or ad-hoc changes that prioritize getting a tree to compile over proper kernel engineering are not acceptable.
+
+- **Follow proper porting practices:** When rebasing, updating, or bringing up a kernel, all required downstream and OEM changes (such as device-specific drivers, board files, devicetree adjustments, and vendor hooks) **MUST** be properly ported and preserved. Essential vendor logic **MUST NOT** be dropped, stubbed out, or replaced with speculative rewrites.
+- **Respect the target kernel architecture:** Android Common Kernel (ACK) and OEM/SoC vendor trees **MUST NOT** be treated as interchangeable with mainline Linux. Contributions **MUST** account for the differences in kernel interfaces, GKI/KMI requirements, and vendor-specific subsystems rather than applying incompatible mainline assumptions or blind cherry-picks.
+- **Avoid hack-driven workarounds:** A kernel tree **MUST NOT** rely on accumulated hacks, forced compatibility shims, or arbitrary workarounds to compile or boot. Every change **SHOULD** address the root cause cleanly and follow standard kernel conventions.
+- **Maintainable history:** Kernel commits **MUST** be clean, atomic, and understandable by human maintainers. Large, unexplained, or improvised patchsets generated without full comprehension and verification on hardware **MUST NOT** be submitted.
